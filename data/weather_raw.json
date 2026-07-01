@@ -1,0 +1,10 @@
+{
+  "city": "Phnom Penh",
+  "temperature": 37.48,
+  "feels_like": 39.9,
+  "humidity": 34,
+  "pressure": 1004,
+  "wind_speed": 2.72,
+  "description": "overcast clouds",
+  "extracted_at": "2026-05-15T13:55:01.414090+07:00"
+}
